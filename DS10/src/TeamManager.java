@@ -378,7 +378,7 @@ public class TeamManager
                         else {
                             wl = 'T';
                             ties++;
-                        } // tie
+                        } //tie
 
                         System.out.printf("vs %-8s %-3c %d-%d\n", opName, wl, ms, os);// work on this lien
                         System.out.println();
